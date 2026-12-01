@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-01",
+  "contributions": {
+    "copilot": {
+      "prs": 2201074,
+      "merged": 1589034,
+      "commits": 4420940
+    },
+    "cursor": {
+      "prs": 2230275,
+      "merged": 1601715,
+      "commits": 3225454
+    },
+    "codex": {
+      "prs": 9684513,
+      "merged": 8463113,
+      "commits": 1079715
+    },
+    "devin": {
+      "prs": 374184,
+      "merged": 242669,
+      "commits": 620664
+    },
+    "claude": {
+      "prs": 85270,
+      "merged": 71263,
+      "commits": 6200039
+    },
+    "codegen": {
+      "prs": 9330,
+      "merged": 3936,
+      "commits": 12624
+    },
+    "vercel": {
+      "prs": 306684,
+      "merged": 153763,
+      "commits": 325394
+    }
+  },
+  "reviews": {
+    "coderabbit": {
+      "count": 10741646
+    },
+    "ellipsis": {
+      "count": 65479
+    },
+    "sourcery": {
+      "count": 1140450
+    },
+    "greptile": {
+      "count": 1287143
+    },
+    "jules": {
+      "count": 1790305
+    }
+  }
+}
