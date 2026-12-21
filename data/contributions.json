@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T04:55:23.093Z",
+  "lastUpdated": "2026-12-21T14:45:36.533Z",
   "agents": [
     {
       "id": "copilot",
@@ -8,11 +8,11 @@
       "prQuery": "head:copilot/",
       "commitQuery": "author:copilot-swe-agent[bot]",
       "stats": {
-        "totalPRs": 2211717,
-        "readyPRs": 1664168,
-        "mergedPRs": 1593865,
-        "successRate": 95.78,
-        "totalCommits": 4408460
+        "totalPRs": 2211956,
+        "readyPRs": 1664323,
+        "mergedPRs": 1593959,
+        "successRate": 95.77,
+        "totalCommits": 4410099
       }
     },
     {
@@ -22,11 +22,11 @@
       "prQuery": "head:cursor/",
       "commitQuery": "\"Co-authored-by: Cursor\"",
       "stats": {
-        "totalPRs": 2441281,
-        "readyPRs": 1882340,
-        "mergedPRs": 1771935,
-        "successRate": 94.13,
-        "totalCommits": 3174758
+        "totalPRs": 2446003,
+        "readyPRs": 1887199,
+        "mergedPRs": 1776020,
+        "successRate": 94.11,
+        "totalCommits": 3001880
       }
     },
     {
@@ -36,11 +36,11 @@
       "prQuery": "head:codex/",
       "commitQuery": "\"OpenAI Codex\"",
       "stats": {
-        "totalPRs": 10425605,
-        "readyPRs": 9991977,
-        "mergedPRs": 9113736,
-        "successRate": 91.21,
-        "totalCommits": 1218805
+        "totalPRs": 10446482,
+        "readyPRs": 10011486,
+        "mergedPRs": 9132207,
+        "successRate": 91.22,
+        "totalCommits": 1233412
       }
     },
     {
@@ -50,11 +50,11 @@
       "prQuery": "author:devin-ai-integration[bot]",
       "commitQuery": "author:devin-ai-integration[bot]",
       "stats": {
-        "totalPRs": 409536,
-        "readyPRs": 401879,
-        "mergedPRs": 273509,
-        "successRate": 68.06,
-        "totalCommits": 725240
+        "totalPRs": 409865,
+        "readyPRs": 402210,
+        "mergedPRs": 273791,
+        "successRate": 68.07,
+        "totalCommits": 726810
       }
     },
     {
@@ -64,11 +64,11 @@
       "prQuery": "author:app/claude",
       "commitQuery": "\"Generated with Claude Code\"",
       "stats": {
-        "totalPRs": 97526,
-        "readyPRs": 94678,
-        "mergedPRs": 82162,
-        "successRate": 86.78,
-        "totalCommits": 4408563
+        "totalPRs": 97714,
+        "readyPRs": 94867,
+        "mergedPRs": 82320,
+        "successRate": 86.77,
+        "totalCommits": 4682337
       }
     },
     {
@@ -92,11 +92,11 @@
       "prQuery": "author:vercel[bot]",
       "commitQuery": "author:vercel[bot]",
       "stats": {
-        "totalPRs": 314407,
-        "readyPRs": 165500,
-        "mergedPRs": 159379,
-        "successRate": 96.3,
-        "totalCommits": 328794
+        "totalPRs": 314538,
+        "readyPRs": 165617,
+        "mergedPRs": 159472,
+        "successRate": 96.29,
+        "totalCommits": 328900
       }
     }
   ]
