@@ -2,56 +2,56 @@
   "date": "2026-12-25",
   "contributions": {
     "copilot": {
-      "prs": 2211488,
-      "merged": 1592924,
-      "commits": 4419911
+      "prs": 2211125,
+      "merged": 1592800,
+      "commits": 4419097
     },
     "cursor": {
-      "prs": 2488160,
-      "merged": 1812770,
-      "commits": 0
+      "prs": 2492144,
+      "merged": 1816274,
+      "commits": 2826855
     },
     "codex": {
-      "prs": 10558908,
-      "merged": 9232242,
-      "commits": 1241277
+      "prs": 10567450,
+      "merged": 9239396,
+      "commits": 1277962
     },
     "devin": {
-      "prs": 416136,
-      "merged": 279409,
-      "commits": 745789
+      "prs": 416020,
+      "merged": 279359,
+      "commits": 746039
     },
     "claude": {
-      "prs": 100464,
-      "merged": 84709,
-      "commits": 3543480
+      "prs": 100661,
+      "merged": 84929,
+      "commits": 6393463
     },
     "codegen": {
-      "prs": 8889,
-      "merged": 3849,
-      "commits": 12444
+      "prs": 8821,
+      "merged": 3822,
+      "commits": 12453
     },
     "vercel": {
-      "prs": 315567,
-      "merged": 160294,
-      "commits": 329049
+      "prs": 315714,
+      "merged": 160408,
+      "commits": 329211
     }
   },
   "reviews": {
     "coderabbit": {
-      "count": 12804864
+      "count": 12846307
     },
     "ellipsis": {
       "count": 65474
     },
     "sourcery": {
-      "count": 1266261
+      "count": 1269266
     },
     "greptile": {
-      "count": 1484430
+      "count": 1488860
     },
     "jules": {
-      "count": 1771579
+      "count": 1771379
     }
   }
 }
