@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T12:58:06.304Z",
+  "lastUpdated": "2026-12-27T22:02:35.114Z",
   "agents": [
     {
       "id": "coderabbit",
@@ -7,8 +7,8 @@
       "color": "#f97316",
       "query": "commenter:coderabbitai[bot]",
       "stats": {
-        "totalReviews": 13014491,
-        "last7Days": 701743,
+        "totalReviews": 13057559,
+        "last7Days": 744737,
         "trend": 0
       }
     },
@@ -29,8 +29,8 @@
       "color": "#ec4899",
       "query": "commenter:sourcery-ai[bot]",
       "stats": {
-        "totalReviews": 1289029,
-        "last7Days": 45843,
+        "totalReviews": 1291623,
+        "last7Days": 48800,
         "trend": 0
       }
     },
@@ -40,8 +40,8 @@
       "color": "#22c55e",
       "query": "commenter:greptile-apps[bot]",
       "stats": {
-        "totalReviews": 1503805,
-        "last7Days": 67885,
+        "totalReviews": 1507749,
+        "last7Days": 72036,
         "trend": 0
       }
     },
@@ -51,7 +51,7 @@
       "color": "#4285f4",
       "query": "commenter:google-labs-jules[bot]",
       "stats": {
-        "totalReviews": 1770636,
+        "totalReviews": 1770628,
         "last7Days": 0,
         "trend": 0
       }
